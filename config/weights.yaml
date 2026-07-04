@@ -1,0 +1,35 @@
+# LEI category weights (Regime spec). Must sum to 1.0.
+lei_weights:
+  financial: 0.35
+  pmi: 0.25
+  credit: 0.20
+  consumption: 0.10
+  external: 0.10
+
+# Regime -> favoured sectors (Rebalancer Step 1).
+sector_rotation:
+  Recovery:    [Banks, Capital Goods, Realty, Auto]
+  Expansion:   [Industrials, Metals, Energy, Midcaps]
+  Slowdown:    [IT, FMCG, Pharma]
+  Contraction: [FMCG, Pharma, Utilities]
+
+# Optimizer penalties.
+lambdas:
+  variance: 1.0
+  turnover: 0.5
+  concentration: 0.5
+
+# Portfolio constraints (Rebalancer).
+constraints:
+  max_stock_weight: 0.10
+  max_industry_weight: 0.25
+  max_sector_weight: 0.35
+  cash_min: 0.00
+  cash_max: 0.20
+  min_holdings: 10
+  max_holdings: 30
+
+# Correlation gates.
+correlation:
+  inter_industry_max: 0.70
+  intra_industry_min: 0.60

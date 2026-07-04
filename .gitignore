@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.session
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data & caches (do not version large/PII data)
+data/*.db
+data/*.sqlite
+data/cache/
+data/raw/
+*.parquet
+*.csv
+!data/seed/*.csv
+
+# Reports / exports
+reports/*.pdf
+reports/*.html
+exports/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local artifacts in this folder
+Advanced_Option_Chain.exe
+ID.jpg
